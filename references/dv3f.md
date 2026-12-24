@@ -70,6 +70,7 @@ Correspondances détaillées : `/doc/guide/dv3f/correspondance-entre-les-variabl
 
 ### Dénombrement
 - Une mutation contient 0, 1 ou plusieurs locaux et parcelles : ne jamais supposer un bien par mutation. Compter les mutations sur `idmutation`, les locaux sur `iddispoloc` ou `l_idlocmut`, les parcelles en distinguant mutées et concernées.
+- `valeurfonc` vaut pour toute la mutation : agréger au niveau mutation avant de joindre aux parcelles ou aux locaux, sous peine de le compter plusieurs fois.
 - Une vente d'appartement rend la parcelle « concernée » sans qu'elle soit « mutée ».
 - Mutations complexes absentes (très grandes copropriétés, litiges) : volumes sous-estimés.
 - `l_idlocmut` incomplet en cas de délai de remontée, notamment en VEFA.

@@ -11,7 +11,7 @@
 - Les définitions (logement, bâtiment, propriétaire, vacance, résidence secondaire) diffèrent de celles de l'INSEE : ne pas comparer les niveaux, au mieux les tendances.
 
 ## Ruptures liées à la suppression de la taxe d'habitation
-- Depuis 2023, l'occupation des logements n'est plus alimentée par la TH mais par les déclarations GMBI. En 2025, `ccthp` n'est plus mis à jour dans les FF. Les variables dérivées (`loghvac*`, `rppo_rs`, positions d'occupation de `typeloc`) deviennent inutilisables hors redressement réservé aux ayants droit Lovac.
+- Depuis 2023, l'occupation des logements n'est plus alimentée par la TH mais par les déclarations GMBI. En 2025, `ccthp` n'est plus mis à jour dans les FF. Les variables dérivées (`loghvac*`, `rppo_rs`, positions d'occupation de `typeloc`) deviennent inutilisables hors redressement réservé aux ayants droit Lovac. Millésime 2025 : `ccthp` et la vacance sont signalés comme non fiables depuis la fin de la taxe d'habitation.
 - Lovac connaît une rupture de série en 2024.
 
 ## Accès, confidentialité, anonymisation
